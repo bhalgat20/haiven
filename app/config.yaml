@@ -171,6 +171,15 @@ embeddings:
       azure_deployment: ${AZURE_OPENAI_DEPLOYMENT_NAME_EMBEDDINGS}
       api_key: ${AZURE_OPENAI_API_KEY}
 
+  - id: text-embedding-3-large
+    name: Text Embedding 3 Large on Azure
+    provider: azure
+    config:
+      azure_endpoint: ${AZURE_OPENAI_API_BASE}
+      api_version: ${AZURE_OPENAI_API_VERSION_EMBEDDINGS}
+      azure_deployment: ${AZURE_OPENAI_DEPLOYMENT_NAME_EMBEDDINGS}
+      api_key: ${AZURE_OPENAI_API_KEY}
+
   - id: open-ai-text-embedding-ada-002
     name: Text Embedding Ada v2 on OpenAI
     provider: OpenAI
